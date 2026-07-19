@@ -57,8 +57,8 @@ public class Main {
         byte oneMonth = 1;
         byte thereAreThirtyDaysInOneMonth = 30;
         short hoursPerMons = (short) (thereAreThirtyDaysInOneMonth * twentyFourHours);
-        short minutesPerMons = (short) (hoursPerMons * minutesInAnHour);
-        int productivityInOneMonth = (int) minutesPerMons * productivityInOneMinute;;
+        int minutesPerMons =  (hoursPerMons * minutesInAnHour);
+        int productivityInOneMonth = minutesPerMons * productivityInOneMinute;
         System.out.println("За " + oneMonth + " месяц машина произвела " + productivityInOneMonth + " штук бутылок");
         System.out.println("Почему не получается правильно посчитать За 1 месяц???");
         System.out.println("Задание N5");
