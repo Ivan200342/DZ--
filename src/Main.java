@@ -2,14 +2,115 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
-
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        System.out.println("Задание N1");
+        int apple = 98;
+        System.out.println("Значение переменной appl с типом int равно " + apple);
+        byte watermelon = 127;
+        System.out.println("Значение переменной watermelon с типом byte равно " + watermelon);
+        short orange = 1925;
+        System.out.println("Значение переменной orange с типом short равно " + orange);
+        long peaches = 198535L;
+        System.out.println("Значение переменной peaches с типом long равно " + peaches);
+        float grape = 198.57f;
+        System.out.println("Значение переменной grape с типом float равно " + grape + " кг");
+        double driedFruits = 16535.98;
+        System.out.println("Значение переменной driedFruits с типом double равно " + driedFruits + " кг");
+        System.out.println("Задание N2");
+        float a = 27.12f;
+        System.out.println("Для ззначения " + a + " лучше подходит переменная float");
+        long b = 987678965549L;
+        System.out.println("Для значения " + b + " лучше подходит переменная long");
+        float c = 2.786f;
+        System.out.println("Для значения " + c + " лучше подходит переменная float");
+        short d = 569;
+        System.out.println("Для значения " + d + " лучше подходит переменная short");
+        short e = -159;
+        System.out.println("Для значения " + e + " лучше подходит переменная short");
+        short f = 27897;
+        System.out.println("Для значения " + f + " Лучше подхолдит переменная short");
+        byte g = 67;
+        System.out.println("Для значения " + g + " лучше подходит переменная byte");
+        System.out.println("Задание N3");
+        byte classLP = 23;
+        byte classAS = 27;
+        byte classEA = 30;
+        short totalNumberOfSheetsOfPaper = 480;
+        byte sheetsOfPaper = (byte) (totalNumberOfSheetsOfPaper / (classLP+classAS+classEA));
+        System.out.println("На каждого ученика расчитано " + sheetsOfPaper + " листов бумаги");
+        System.out.println("Задание N4");
+        byte productivityInTwoMinute = 16;
+        byte productivityInOneMinute = (byte) (productivityInTwoMinute / 2);
+        byte twentyHours = 20;
+        short productivityInTwentyHours = (short) (productivityInOneMinute * twentyHours);
+        System.out.println("За " + twentyHours + " минут машина произвела " + productivityInTwentyHours + " штук бутылок");
+        byte twentyFourHours = 24;
+        byte minutesInAnHour = 60;
+        short minutesInTwentyFourHours = (short) (minutesInAnHour * twentyFourHours);
+        short productivityInTwentyFourHours = (short) (productivityInOneMinute * minutesInTwentyFourHours);
+        System.out.println("За " + twentyFourHours + " часа машина произвела " + productivityInTwentyFourHours + " штук бутылок");
+        byte hoursInOneDay = 12;
+        byte threeDays = 3;
+        byte hoursInThreeDay = (byte) (hoursInOneDay * threeDays);
+        short minutesInThreeDays = (short) (hoursInThreeDay * minutesInAnHour);
+        short productivityInThreeDays = (short) (productivityInOneMinute * minutesInThreeDays);
+        System.out.println("За " + threeDays + " дня машина произвела " + productivityInThreeDays + " штук бутылок");
+        byte oneMonth = 1;
+        byte thereAreThirtyDaysInOneMonth = 30;
+        short hoursPerMons = (short) (thereAreThirtyDaysInOneMonth * twentyFourHours);
+        short minutesPerMons = (short) (hoursPerMons * minutesInAnHour);
+        int productivityInOneMonth = (int) minutesPerMons * productivityInOneMinute;;
+        System.out.println("За " + oneMonth + " месяц машина произвела " + productivityInOneMonth + " штук бутылок");
+        System.out.println("Почему не получается правильно посчитать За 1 месяц???");
+        System.out.println("Задание N5");
+        byte totalNumberOfCansOfPaint = 120;
+        byte oneClassTwoCansOfWhite = 2;
+        byte oneClassFourCansOfBrown = 4;
+        byte onOneClassNeedsPaints  = (byte) (oneClassTwoCansOfWhite + oneClassFourCansOfBrown);
+        byte totalClasses = (byte) (totalNumberOfCansOfPaint / (oneClassTwoCansOfWhite + oneClassFourCansOfBrown));
+        short totalCansOfWhitePaint = (short) (totalClasses * oneClassTwoCansOfWhite);
+        short totalCansOfBrawnPaint = (short) (totalClasses * oneClassFourCansOfBrown);
+        System.out.println("В школе где " + totalClasses + " классов, нужно " + totalCansOfWhitePaint + " банок белой краски и " + totalCansOfBrawnPaint + " банок коричневой краски");
+        System.out.println( "Задание N6");
+        byte bananas = 5;
+        byte bananaWeight = 80;
+        short milk = 200;
+        byte milkWeight = 105;
+        byte iceCream = 2;
+        byte iceCreamWeight = 100;
+        byte warEggs = 4;
+        byte warEggsWeight = 70;
+        int totalBreakfast = (bananas * bananaWeight) + (milk * milkWeight / 100) + (iceCream * iceCreamWeight) + (warEggs * warEggsWeight);
+        float totalBreakfastKg = (float) (totalBreakfast / 1000);
+        System.out.println("Вес спортзавтрака в граммах состовляет " + totalBreakfast + " а в килограммах " + totalBreakfastKg);
+        System.out.println("Задание N7");
+        byte loseWeightKg = 7;
+        short loseWeightG = (short) (loseWeightKg * 1000);
+        short loseWeightInADay1 = 250;
+        short loseWeightInADay2 = 500;
+        short weightLossDays1 = (short) (loseWeightG / loseWeightInADay1);
+        short weightLossDays2 = (short) (loseWeightG / loseWeightInADay2);
+        System.out.println("Если сортсмен будет худеть по " + loseWeightInADay1 + "г, в день ему неоходимо " + weightLossDays1 + " дней чтобы похудеть на " + loseWeightKg + "кг");
+        System.out.println("Если спорцмен будет худеть по " + loseWeightInADay2 + "г, в день ему необходимо " + weightLossDays2 + " дней чтобы похудеть на " + loseWeightKg + "кг");
+        System.out.println("Задание 8");
+        float masha = 67760f;
+        float denis =  83690f;
+        float christina = 76230f;
+        float salaryIncrease =  0.1f;
+        byte monthsOfTheYear = 12;
+        float mashaSalaryIncrease = masha * salaryIncrease + masha;
+        float denisSalaryIncrease = denis * salaryIncrease + denis;
+        float christinaSalaryIncrease = christina * salaryIncrease + christina;
+        int mashaHadAnAnnualIncomeWas = (int) masha * monthsOfTheYear;
+        int denisHadAnAnnualIncomeWas = (int) denis * monthsOfTheYear;
+        int christinaHadAnAnnualIncomeWas = (int) christina * monthsOfTheYear;
+        int mashaNewAnnualIncome = (int) mashaSalaryIncrease * monthsOfTheYear;
+        int denisNewAnnualIncome = (int) denisSalaryIncrease * monthsOfTheYear;
+        int christinaNewAnnualIncome = (int) christinaSalaryIncrease * monthsOfTheYear;
+        int mashaDifferenceInAnnualIncome = mashaNewAnnualIncome - mashaHadAnAnnualIncomeWas;
+        int denisDifferenceInAnnualIncome = denisNewAnnualIncome - denisHadAnAnnualIncomeWas;
+        int christinaDifferenceInAnnualIncome = christinaNewAnnualIncome - christinaHadAnAnnualIncomeWas;
+        System.out.println("Маша теперь получает " + mashaSalaryIncrease + " рублей. Годовой доход вырос на " + mashaDifferenceInAnnualIncome + " рублей");
+        System.out.println("Денис теперь получает " + denisSalaryIncrease + " рублей. Годовой доход вырос на " + denisDifferenceInAnnualIncome + " рублей");
+        System.out.println("Кристина теперь получает " + christinaSalaryIncrease + " рублей. Годовой доход вырос на " + christinaDifferenceInAnnualIncome + " рублей");
     }
 }
