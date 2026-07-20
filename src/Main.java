@@ -16,7 +16,7 @@ public class Main {
         double driedFruits = 16535.98;
         System.out.println("Значение переменной driedFruits с типом double равно " + driedFruits + " кг");
         System.out.println("Задание N2");
-        float a = 27.12f;
+        double a = 27.12;
         System.out.println("Для ззначения " + a + " лучше подходит переменная float");
         long b = 987678965549L;
         System.out.println("Для значения " + b + " лучше подходит переменная long");
@@ -26,7 +26,7 @@ public class Main {
         System.out.println("Для значения " + d + " лучше подходит переменная short");
         short e = -159;
         System.out.println("Для значения " + e + " лучше подходит переменная short");
-        short f = 27897;
+        int f = 27897;
         System.out.println("Для значения " + f + " Лучше подхолдит переменная short");
         byte g = 67;
         System.out.println("Для значения " + g + " лучше подходит переменная byte");
@@ -48,11 +48,10 @@ public class Main {
         short minutesInTwentyFourHours = (short) (minutesInAnHour * twentyFourHours);
         short productivityInTwentyFourHours = (short) (productivityInOneMinute * minutesInTwentyFourHours);
         System.out.println("За " + twentyFourHours + " часа машина произвела " + productivityInTwentyFourHours + " штук бутылок");
-        byte hoursInOneDay = 12;
         byte threeDays = 3;
-        byte hoursInThreeDay = (byte) (hoursInOneDay * threeDays);
+        byte hoursInThreeDay = (byte) (twentyFourHours * threeDays);
         short minutesInThreeDays = (short) (hoursInThreeDay * minutesInAnHour);
-        short productivityInThreeDays = (short) (productivityInOneMinute * minutesInThreeDays);
+        int productivityInThreeDays = productivityInOneMinute * minutesInThreeDays;
         System.out.println("За " + threeDays + " дня машина произвела " + productivityInThreeDays + " штук бутылок");
         byte oneMonth = 1;
         byte thereAreThirtyDaysInOneMonth = 30;
@@ -79,7 +78,7 @@ public class Main {
         byte warEggs = 4;
         byte warEggsWeight = 70;
         int totalBreakfast = (bananas * bananaWeight) + (milk * milkWeight / 100) + (iceCream * iceCreamWeight) + (warEggs * warEggsWeight);
-        float totalBreakfastKg = (float) (totalBreakfast / 1000);
+        float totalBreakfastKg = (float) totalBreakfast / 1000;
         System.out.println("Вес спортзавтрака в граммах состовляет " + totalBreakfast + " а в килограммах " + totalBreakfastKg);
         System.out.println("Задание N7");
         byte loseWeightKg = 7;
@@ -88,8 +87,10 @@ public class Main {
         short loseWeightInADay2 = 500;
         short weightLossDays1 = (short) (loseWeightG / loseWeightInADay1);
         short weightLossDays2 = (short) (loseWeightG / loseWeightInADay2);
-        System.out.println("Если сортсмен будет худеть по " + loseWeightInADay1 + "г, в день ему неоходимо " + weightLossDays1 + " дней чтобы похудеть на " + loseWeightKg + "кг");
-        System.out.println("Если спорцмен будет худеть по " + loseWeightInADay2 + "г, в день ему необходимо " + weightLossDays2 + " дней чтобы похудеть на " + loseWeightKg + "кг");
+        short averageNumberOfDays = (short)  ((weightLossDays1 + weightLossDays2) / 2);
+        System.out.println("Если спортсмен будет худеть по " + loseWeightInADay1 + "г, в день ему неоходимо " + weightLossDays1 + " дней чтобы похудеть на " + loseWeightKg + "кг");
+        System.out.println("Если спортсмен будет худеть по " + loseWeightInADay2 + "г, в день ему необходимо " + weightLossDays2 + " дней чтобы похудеть на " + loseWeightKg + "кг");
+        System.out.println("В среднем спортсмену понадобится " + averageNumberOfDays + " день, чтобы похудеть на " + loseWeightKg + " килограмм");
         System.out.println("Задание 8");
         float masha = 67760f;
         float denis =  83690f;
