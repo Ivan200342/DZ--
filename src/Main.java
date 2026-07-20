@@ -63,7 +63,6 @@ public class Main {
         byte totalNumberOfCansOfPaint = 120;
         byte oneClassTwoCansOfWhite = 2;
         byte oneClassFourCansOfBrown = 4;
-        byte onOneClassNeedsPaints  = (byte) (oneClassTwoCansOfWhite + oneClassFourCansOfBrown);
         byte totalClasses = (byte) (totalNumberOfCansOfPaint / (oneClassTwoCansOfWhite + oneClassFourCansOfBrown));
         short totalCansOfWhitePaint = (short) (totalClasses * oneClassTwoCansOfWhite);
         short totalCansOfBrawnPaint = (short) (totalClasses * oneClassFourCansOfBrown);
