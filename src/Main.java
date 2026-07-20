@@ -60,7 +60,6 @@ public class Main {
         int minutesPerMons =  (hoursPerMons * minutesInAnHour);
         int productivityInOneMonth = minutesPerMons * productivityInOneMinute;
         System.out.println("За " + oneMonth + " месяц машина произвела " + productivityInOneMonth + " штук бутылок");
-        System.out.println("Почему не получается правильно посчитать За 1 месяц???");
         System.out.println("Задание N5");
         byte totalNumberOfCansOfPaint = 120;
         byte oneClassTwoCansOfWhite = 2;
