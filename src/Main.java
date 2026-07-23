@@ -17,7 +17,7 @@ public class Main {
         System.out.println("Значение переменной driedFruits с типом double равно " + driedFruits + " кг");
         System.out.println("Задание N2");
         double a = 27.12;
-        System.out.println("Для ззначения " + a + " лучше подходит переменная float");
+        System.out.println("Для ззначения " + a + " лучше подходит переменная double");
         long b = 987678965549L;
         System.out.println("Для значения " + b + " лучше подходит переменная long");
         float c = 2.786f;
@@ -27,7 +27,7 @@ public class Main {
         short e = -159;
         System.out.println("Для значения " + e + " лучше подходит переменная short");
         int f = 27897;
-        System.out.println("Для значения " + f + " Лучше подхолдит переменная short");
+        System.out.println("Для значения " + f + " Лучше подхолдит переменная int");
         byte g = 67;
         System.out.println("Для значения " + g + " лучше подходит переменная byte");
         System.out.println("Задание N3");
